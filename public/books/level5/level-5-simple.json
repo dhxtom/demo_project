@@ -1,0 +1,1921 @@
+{
+  "level": 5,
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Getting Acquainted",
+      "lessons": [
+        {
+          "id": "u1-l1",
+          "title": "Get reacquainted with someone",
+          "grammar": [
+            {
+              "prompt": "We have ___ before.",
+              "options": [
+                "met",
+                "meet",
+                "meeting",
+                "meets"
+              ],
+              "answer": "met",
+              "explanation": "After have, use the past participle of meet: met.",
+              "bookPage": 4
+            },
+            {
+              "prompt": "Sara ___ our guide last Friday.",
+              "options": [
+                "has met",
+                "has meet",
+                "meeting",
+                "met"
+              ],
+              "answer": "met",
+              "explanation": "Last Friday tells us exactly when it happened.",
+              "bookPage": 4
+            },
+            {
+              "prompt": "___ your brother spoken to the new teacher?",
+              "options": [
+                "Does",
+                "Is",
+                "Has",
+                "Have"
+              ],
+              "answer": "Has",
+              "explanation": "Your brother is singular, so the question starts with has.",
+              "bookPage": 4
+            }
+          ],
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “continue to communicate after meeting”?",
+              "options": [
+                "keep in touch",
+                "former student",
+                "hometown",
+                "show someone around"
+              ],
+              "answer": "keep in touch",
+              "explanation": "“keep in touch” means continue to communicate after meeting.",
+              "bookPage": 5
+            },
+            {
+              "prompt": "Which word or phrase means “a person who studied with a teacher in the past”?",
+              "options": [
+                "hometown",
+                "show someone around",
+                "keep in touch",
+                "former student"
+              ],
+              "answer": "former student",
+              "explanation": "“former student” means a person who studied with a teacher in the past.",
+              "bookPage": 5
+            },
+            {
+              "prompt": "Which word or phrase means “the place you come from”?",
+              "options": [
+                "keep in touch",
+                "former student",
+                "hometown",
+                "show someone around"
+              ],
+              "answer": "hometown",
+              "explanation": "“hometown” means the place you come from.",
+              "bookPage": 5
+            },
+            {
+              "prompt": "Which word or phrase means “help a visitor discover a place”?",
+              "options": [
+                "hometown",
+                "show someone around",
+                "keep in touch",
+                "former student"
+              ],
+              "answer": "show someone around",
+              "explanation": "“show someone around” means help a visitor discover a place.",
+              "bookPage": 5
+            },
+            {
+              "prompt": "You meet an old classmate who lives abroad. What do you suggest so you can still exchange news?",
+              "options": [
+                "former student",
+                "hometown",
+                "show someone around",
+                "keep in touch"
+              ],
+              "answer": "keep in touch",
+              "explanation": "Exchanging news by phone or email helps old classmates keep in touch.",
+              "bookPage": 5
+            }
+          ]
+        },
+        {
+          "id": "u1-l2",
+          "title": "Greet a visitor to your country",
+          "grammar": [
+            {
+              "prompt": "Have you ___ climbed a mountain in your life?",
+              "options": [
+                "ever",
+                "since",
+                "ago",
+                "last"
+              ],
+              "answer": "ever",
+              "explanation": "Ever asks whether something has happened at any time in your life.",
+              "bookPage": 6
+            },
+            {
+              "prompt": "We haven't taken the city tour ___.",
+              "options": [
+                "ago",
+                "last",
+                "ever since",
+                "yet"
+              ],
+              "answer": "yet",
+              "explanation": "Yet fits the end of a negative sentence about a plan that is still open.",
+              "bookPage": 6
+            },
+            {
+              "prompt": "Is this your first visit? Yes, I have ___ been here before.",
+              "options": [
+                "already",
+                "often",
+                "never",
+                "always"
+              ],
+              "answer": "never",
+              "explanation": "A first visit means there were zero earlier visits.",
+              "bookPage": 6
+            },
+            {
+              "prompt": "You can put the map away. We've ___ found the museum.",
+              "options": [
+                "last",
+                "already",
+                "yet",
+                "ago"
+              ],
+              "answer": "already",
+              "explanation": "Already tells us that the search is complete.",
+              "bookPage": 6
+            }
+          ],
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “visit places that tourists want to see”?",
+              "options": [
+                "try local food",
+                "take a tour",
+                "climb",
+                "go sightseeing"
+              ],
+              "answer": "go sightseeing",
+              "explanation": "“go sightseeing” means visit places that tourists want to see.",
+              "bookPage": 6
+            },
+            {
+              "prompt": "Which word or phrase means “taste dishes from the place you are visiting”?",
+              "options": [
+                "climb",
+                "go sightseeing",
+                "try local food",
+                "take a tour"
+              ],
+              "answer": "try local food",
+              "explanation": "“try local food” means taste dishes from the place you are visiting.",
+              "bookPage": 6
+            },
+            {
+              "prompt": "Which word or phrase means “visit a place on an organized trip”?",
+              "options": [
+                "try local food",
+                "take a tour",
+                "climb",
+                "go sightseeing"
+              ],
+              "answer": "take a tour",
+              "explanation": "“take a tour” means visit a place on an organized trip.",
+              "bookPage": 6
+            },
+            {
+              "prompt": "Which word or phrase means “go up a mountain or another high place”?",
+              "options": [
+                "climb",
+                "go sightseeing",
+                "try local food",
+                "take a tour"
+              ],
+              "answer": "climb",
+              "explanation": "“climb” means go up a mountain or another high place.",
+              "bookPage": 6
+            },
+            {
+              "prompt": "You have one afternoon to see the city's famous buildings. What do you plan to do?",
+              "options": [
+                "take a tour",
+                "climb",
+                "go sightseeing",
+                "try local food"
+              ],
+              "answer": "go sightseeing",
+              "explanation": "Visiting famous places is sightseeing.",
+              "bookPage": 6
+            }
+          ]
+        },
+        {
+          "id": "u1-l3",
+          "title": "Discuss gestures and customs",
+          "vocabulary": [
+            {
+              "prompt": "what is the name of (1) ?",
+                "image":"/books/level5/chapter1/l3/images/u1-l3.png",
+              "options": [
+                "fist",
+                "pinkie",
+                "thumb",
+                "palm"
+              ],
+              "answer": "thumb",
+              "explanation": "“look at picture in book page 8”",
+              "bookPage": 8
+            },
+            {
+              "prompt": "what is the name of number (6) ?",
+              "image":"/books/level5/chapter1/l3/images/u1-l3.png",
+              "options": [
+                "index finger",
+                "palm",
+                "fist",
+                "pinkie"
+              ],
+              "answer": "palm",
+              "explanation": "“look at picture in book page 8”",
+              "bookPage": 8
+            },
+            {
+              "prompt": "what is the name of (7) ?",
+              "image":"/books/level5/chapter1/l3/images/u1-l3.png",
+              "options": [
+                "fist",
+                "pinkie",
+                "index finger",
+                "ring finger"
+              ],
+              "answer": "fist",
+              "explanation": "“look at picture in book page 8”",
+              "bookPage": 8
+            },
+            {
+              "prompt": "what is the name of (5) ?",
+              "image":"/books/level5/chapter1/l3/images/u1-l3.png",
+              "options": [
+                "index finger",
+                "ring finger",
+                "thumb",
+                "pinkie"
+              ],
+              "answer": "pinkie",
+              "explanation": "“look at picture in book page 8",
+              "bookPage": 8
+            },
+            {
+              "prompt": "what is the name of (2) ?",
+              "image":"/books/level5/chapter1/l3/images/u1-l3.png",
+              "options": [
+                "thumb",
+                "palm",
+                "index finger",
+                "ring finger"
+              ],
+              "answer": "index finger",
+              "explanation": "“look at picture in book page 8”",
+              "bookPage": 8
+            },
+            {
+              "prompt": "what is the name of (4) ?",
+              "image":"/books/level5/chapter1/l3/images/u1-l3.png",
+              "options": [
+                "fist",
+                "ring finger",
+                "thumb",
+                "palm"
+              ],
+              "answer": "ring finger",
+              "explanation": "“look at picture in book page 8”",
+              "bookPage": 8
+            },
+            {
+              "prompt": "what is the name of (3) ?",
+              "image":"/books/level5/chapter1/l3/images/u1-l3.png",
+              "options": [
+                "middle finger",
+                "thumb",
+                "palm",
+                "pinkie"
+              ],
+              "answer": "middle finger",
+              "explanation": "“look at picture in book page 8”",
+              "bookPage": 8
+            }
+          ]
+        },
+        {
+          "id": "u1-l4",
+          "title": "Describe an interesting experience",
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “so interesting that it holds your attention”?",
+              "options": [
+                "disgusting",
+                "fascinating",
+                "thrilling",
+                "frightening"
+              ],
+              "answer": "fascinating",
+              "explanation": "“fascinating” means so interesting that it holds your attention.",
+              "bookPage": 10
+            },
+            {
+              "prompt": "Which word or phrase means “full of excitement”?",
+              "options": [
+                "thrilling",
+                "frightening",
+                "disgusting",
+                "fascinating"
+              ],
+              "answer": "thrilling",
+              "explanation": "“thrilling” means full of excitement.",
+              "bookPage": 10
+            },
+            {
+              "prompt": "Which word or phrase means “likely to make someone feel afraid”?",
+              "options": [
+                "disgusting",
+                "fascinating",
+                "thrilling",
+                "frightening"
+              ],
+              "answer": "frightening",
+              "explanation": "“frightening” means likely to make someone feel afraid.",
+              "bookPage": 10
+            },
+            {
+              "prompt": "Which word or phrase means “so unpleasant that it makes you feel sick”?",
+              "options": [
+                "thrilling",
+                "frightening",
+                "disgusting",
+                "fascinating"
+              ],
+              "answer": "disgusting",
+              "explanation": "“disgusting” means so unpleasant that it makes you feel sick.",
+              "bookPage": 10
+            },
+            {
+              "prompt": "The smell of the food made me feel sick. Which adjective describes the food?",
+              "options": [
+                "disgusting",
+                "fascinating",
+                "thrilling",
+                "frightening"
+              ],
+              "answer": "disgusting",
+              "explanation": "The food caused a strong feeling of dislike, so disgusting fits.",
+              "bookPage": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Going to the Movies",
+      "lessons": [
+        {
+          "id": "u2-l1",
+          "title": "Apologize for being late",
+          "grammar": [
+            {
+              "prompt": "I've been in line ___ twenty minutes.",
+              "options": [
+                "for",
+                "since",
+                "at",
+                "from"
+              ],
+              "answer": "for",
+              "explanation": "Twenty minutes is a length of time.",
+              "bookPage": 16
+            },
+            {
+              "prompt": "We've known each other ___ our first day at school.",
+              "options": [
+                "for",
+                "during",
+                "until",
+                "since"
+              ],
+              "answer": "since",
+              "explanation": "The first day marks the beginning of the friendship.",
+              "bookPage": 16
+            },
+            {
+              "prompt": "How long ___ you been here?",
+              "options": [
+                "did",
+                "do",
+                "have",
+                "are"
+              ],
+              "answer": "have",
+              "explanation": "Have and the past participle been form the present perfect.",
+              "bookPage": 16
+            },
+            {
+              "prompt": "She has waited ___ noon. It is now one o'clock.",
+              "options": [
+                "until",
+                "since",
+                "for",
+                "on"
+              ],
+              "answer": "since",
+              "explanation": "Noon is the point when the wait began.",
+              "bookPage": 16
+            }
+          ],
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “be delayed because the roads are crowded”?",
+              "options": [
+                "get stuck in traffic",
+                "sold out",
+                "owe",
+                "it's on me"
+              ],
+              "answer": "get stuck in traffic",
+              "explanation": "“get stuck in traffic” means be delayed because the roads are crowded.",
+              "bookPage": 17
+            },
+            {
+              "prompt": "Which word or phrase means “having no tickets left”?",
+              "options": [
+                "owe",
+                "it's on me",
+                "get stuck in traffic",
+                "sold out"
+              ],
+              "answer": "sold out",
+              "explanation": "“sold out” means having no tickets left.",
+              "bookPage": 17
+            },
+            {
+              "prompt": "Which word or phrase means “need to pay someone back”?",
+              "options": [
+                "get stuck in traffic",
+                "sold out",
+                "owe",
+                "it's on me"
+              ],
+              "answer": "owe",
+              "explanation": "“owe” means need to pay someone back.",
+              "bookPage": 17
+            },
+            {
+              "prompt": "Which word or phrase means “I will pay for you”?",
+              "options": [
+                "owe",
+                "it's on me",
+                "get stuck in traffic",
+                "sold out"
+              ],
+              "answer": "it's on me",
+              "explanation": "“it's on me” means I will pay for you.",
+              "bookPage": 17
+            },
+            {
+              "prompt": "You reach the ticket window and every seat has been booked. What does the sign say?",
+              "options": [
+                "get stuck in traffic",
+                "owe",
+                "it's on me",
+                "sold out"
+              ],
+              "answer": "sold out",
+              "explanation": "A sold-out show has no tickets available to buy.",
+              "bookPage": 17
+            }
+          ]
+        },
+        {
+          "id": "u2-l2",
+          "title": "Discuss preferences for movie genres",
+          "grammar": [
+            {
+              "prompt": "I'd like ___ two tickets.",
+              "options": [
+                "to buy",
+                "buy",
+                "bought",
+                "buys"
+              ],
+              "answer": "to buy",
+              "explanation": "Would like takes a to-infinitive before another verb.",
+              "bookPage": 18
+            },
+            {
+              "prompt": "We'd rather ___ the later show.",
+              "options": [
+                "to see",
+                "saw",
+                "seeing",
+                "see"
+              ],
+              "answer": "see",
+              "explanation": "Use the base verb see after would rather.",
+              "bookPage": 18
+            },
+            {
+              "prompt": "I'd rather ___ tonight. I'm tired.",
+              "options": [
+                "don't go",
+                "not going",
+                "not go",
+                "not to go"
+              ],
+              "answer": "not go",
+              "explanation": "A negative preference takes rather not followed by the base verb.",
+              "bookPage": 18
+            }
+          ],
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “a film that explores real people or events”?",
+              "options": [
+                "horror film",
+                "science fiction film",
+                "animated film",
+                "documentary"
+              ],
+              "answer": "documentary",
+              "explanation": "“documentary” means a film that explores real people or events.",
+              "bookPage": 18
+            },
+            {
+              "prompt": "Which word or phrase means “a film designed to scare viewers”?",
+              "options": [
+                "animated film",
+                "documentary",
+                "horror film",
+                "science fiction film"
+              ],
+              "answer": "horror film",
+              "explanation": "“horror film” means a film designed to scare viewers.",
+              "bookPage": 18
+            },
+            {
+              "prompt": "Which word or phrase means “a film about imagined technology or life on other worlds”?",
+              "options": [
+                "horror film",
+                "science fiction film",
+                "animated film",
+                "documentary"
+              ],
+              "answer": "science fiction film",
+              "explanation": "“science fiction film” means a film about imagined technology or life on other worlds.",
+              "bookPage": 18
+            },
+            {
+              "prompt": "Which word or phrase means “a film made with drawings or computer-created images”?",
+              "options": [
+                "animated film",
+                "documentary",
+                "horror film",
+                "science fiction film"
+              ],
+              "answer": "animated film",
+              "explanation": "“animated film” means a film made with drawings or computer-created images.",
+              "bookPage": 18
+            },
+            {
+              "prompt": "A director interviews real farmers about a drought. Which genre fits best?",
+              "options": [
+                "science fiction film",
+                "animated film",
+                "documentary",
+                "horror film"
+              ],
+              "answer": "documentary",
+              "explanation": "A documentary can use interviews to tell a factual story.",
+              "bookPage": 18
+            }
+          ]
+        },
+        {
+          "id": "u2-l3",
+          "title": "Describe and recommend movies",
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “funny enough to make you laugh a lot”?",
+              "options": [
+                "unforgettable",
+                "boring",
+                "hilarious",
+                "thought-provoking"
+              ],
+              "answer": "hilarious",
+              "explanation": "“hilarious” means funny enough to make you laugh a lot.",
+              "bookPage": 20
+            },
+            {
+              "prompt": "Which word or phrase means “encouraging you to think deeply”?",
+              "options": [
+                "weird",
+                "thought-provoking",
+                "unforgettable",
+                "boring"
+              ],
+              "answer": "thought-provoking",
+              "explanation": "“thought-provoking” means encouraging you to think deeply.",
+              "bookPage": 20
+            },
+            {
+              "prompt": "Which word or phrase means “so memorable that it stays in your mind”?",
+              "options": [
+                "unforgettable",
+                "boring",
+                "weird",
+                "romantic"
+              ],
+              "answer": "unforgettable",
+              "explanation": "“unforgettable” means so memorable that it stays in your mind.",
+              "bookPage": 20
+            },
+            {
+              "prompt": "Which word or phrase means “unable to hold your interest”?",
+              "options": [
+                "weird",
+                "romantic",
+                "hilarious",
+                "boring"
+              ],
+              "answer": "boring",
+              "explanation": "“boring” means unable to hold your interest.",
+              "bookPage": 20
+            },
+            {
+              "prompt": "Which word or phrase means “very strange”?",
+              "options": [
+                "hilarious",
+                "thought-provoking",
+                "weird",
+                "romantic"
+              ],
+              "answer": "weird",
+              "explanation": "“weird” means very strange.",
+              "bookPage": 20
+            },
+            {
+              "prompt": "Which word or phrase means “about love”?",
+              "options": [
+                "unforgettable",
+                "romantic",
+                "hilarious",
+                "thought-provoking"
+              ],
+              "answer": "romantic",
+              "explanation": "“romantic” means about love.",
+              "bookPage": 20
+            },
+            {
+              "prompt": "We were still debating the movie's main question the next day. Which adjective fits?",
+              "options": [
+                "boring",
+                "thought-provoking",
+                "hilarious",
+                "unforgettable"
+              ],
+              "answer": "thought-provoking",
+              "explanation": "The movie got the group thinking and talking about an idea.",
+              "bookPage": 20
+            }
+          ]
+        },
+        {
+          "id": "u2-l4",
+          "title": "Discuss effects of violence on viewers",
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “ready to fight or attack”?",
+              "options": [
+                "consequences",
+                "aggressive",
+                "violence",
+                "punishment"
+              ],
+              "answer": "aggressive",
+              "explanation": "“aggressive” means ready to fight or attack.",
+              "bookPage": 22
+            },
+            {
+              "prompt": "Which word or phrase means “the use of force to hurt someone”?",
+              "options": [
+                "violence",
+                "punishment",
+                "consequences",
+                "aggressive"
+              ],
+              "answer": "violence",
+              "explanation": "“violence” means the use of force to hurt someone.",
+              "bookPage": 22
+            },
+            {
+              "prompt": "Which word or phrase means “a penalty for doing something wrong”?",
+              "options": [
+                "consequences",
+                "aggressive",
+                "violence",
+                "punishment"
+              ],
+              "answer": "punishment",
+              "explanation": "“punishment” means a penalty for doing something wrong.",
+              "bookPage": 22
+            },
+            {
+              "prompt": "Which word or phrase means “results that follow an action”?",
+              "options": [
+                "violence",
+                "punishment",
+                "consequences",
+                "aggressive"
+              ],
+              "answer": "consequences",
+              "explanation": "“consequences” means results that follow an action.",
+              "bookPage": 22
+            },
+            {
+              "prompt": "A character breaks a rule and loses his job as a result. Losing his job is one of the ___.",
+              "options": [
+                "consequences",
+                "aggressive",
+                "violence",
+                "punishment"
+              ],
+              "answer": "consequences",
+              "explanation": "Consequences are things that happen as a result of a choice.",
+              "bookPage": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Staying in Hotels",
+      "lessons": [
+        {
+          "id": "u3-l1",
+          "title": "Leave and take a message",
+          "grammar": [
+            {
+              "prompt": "The manager will ___ you this evening.",
+              "options": [
+                "call",
+                "calls",
+                "called",
+                "calling"
+              ],
+              "answer": "call",
+              "explanation": "Call stays in its base form after will.",
+              "bookPage": 28
+            },
+            {
+              "prompt": "___ the shuttle arrive before ten?",
+              "options": [
+                "Does it",
+                "Is",
+                "Has",
+                "Will"
+              ],
+              "answer": "Will",
+              "explanation": "Will starts a future question with the base verb arrive.",
+              "bookPage": 28
+            },
+            {
+              "prompt": "He won't ___ at reception tomorrow.",
+              "options": [
+                "being",
+                "was",
+                "be",
+                "is"
+              ],
+              "answer": "be",
+              "explanation": "Won't takes the base form be.",
+              "bookPage": 28
+            }
+          ],
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “give information to be passed on to another person”?",
+              "options": [
+                "leave a message",
+                "call back",
+                "guest",
+                "front desk"
+              ],
+              "answer": "leave a message",
+              "explanation": "“leave a message” means give information to be passed on to another person.",
+              "bookPage": 28
+            },
+            {
+              "prompt": "Which word or phrase means “phone someone again”?",
+              "options": [
+                "guest",
+                "front desk",
+                "leave a message",
+                "call back"
+              ],
+              "answer": "call back",
+              "explanation": "“call back” means phone someone again.",
+              "bookPage": 28
+            },
+            {
+              "prompt": "Which word or phrase means “a person staying at a hotel”?",
+              "options": [
+                "leave a message",
+                "call back",
+                "guest",
+                "front desk"
+              ],
+              "answer": "guest",
+              "explanation": "“guest” means a person staying at a hotel.",
+              "bookPage": 28
+            },
+            {
+              "prompt": "Which word or phrase means “the place where hotel staff welcome guests”?",
+              "options": [
+                "guest",
+                "front desk",
+                "leave a message",
+                "call back"
+              ],
+              "answer": "front desk",
+              "explanation": "“front desk” means the place where hotel staff welcome guests.",
+              "bookPage": 28
+            },
+            {
+              "prompt": "Nora is out. You tell the receptionist what you want Nora to hear later. What do you do?",
+              "options": [
+                "call back",
+                "guest",
+                "front desk",
+                "leave a message"
+              ],
+              "answer": "leave a message",
+              "explanation": "The receptionist will pass your message to Nora.",
+              "bookPage": 28
+            }
+          ]
+        },
+        {
+          "id": "u3-l2",
+          "title": "Check into a hotel",
+          "grammar": [
+            {
+              "prompt": "If the guest ___ early, we'll keep her bags.",
+              "options": [
+                "arrives",
+                "will arrive",
+                "arriving",
+                "arrive"
+              ],
+              "answer": "arrives",
+              "explanation": "The if-clause needs present simple. Guest is singular.",
+              "bookPage": 30
+            },
+            {
+              "prompt": "If we miss the shuttle, we ___ a taxi tomorrow.",
+              "options": [
+                "took",
+                "taking",
+                "have took",
+                "will take"
+              ],
+              "answer": "will take",
+              "explanation": "Will take describes the future result.",
+              "bookPage": 30
+            },
+            {
+              "prompt": "We'll call you if a room ___ available.",
+              "options": [
+                "becoming",
+                "become",
+                "becomes",
+                "will becomes"
+              ],
+              "answer": "becomes",
+              "explanation": "Room is singular, so use becomes in the condition.",
+              "bookPage": 30
+            },
+            {
+              "prompt": "If the café ___ open, we'll eat there.",
+              "options": [
+                "be",
+                "is",
+                "will be",
+                "being"
+              ],
+              "answer": "is",
+              "explanation": "Use the present form is after if for this future possibility.",
+              "bookPage": 30
+            }
+          ],
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “register when you arrive at a hotel”?",
+              "options": [
+                "reservation",
+                "credit card",
+                "check out",
+                "check in"
+              ],
+              "answer": "check in",
+              "explanation": "“check in” means register when you arrive at a hotel.",
+              "bookPage": 31
+            },
+            {
+              "prompt": "Which word or phrase means “an arrangement to keep a room for you”?",
+              "options": [
+                "check out",
+                "check in",
+                "reservation",
+                "credit card"
+              ],
+              "answer": "reservation",
+              "explanation": "“reservation” means an arrangement to keep a room for you.",
+              "bookPage": 30
+            },
+            {
+              "prompt": "Which word or phrase means “a card that lets you buy something and pay the issuer later”?",
+              "options": [
+                "reservation",
+                "credit card",
+                "check out",
+                "check in"
+              ],
+              "answer": "credit card",
+              "explanation": "“credit card” means a card that lets you buy something and pay the issuer later.",
+              "bookPage": 31
+            },
+            {
+              "prompt": "Which word or phrase means “complete the process of leaving a hotel”?",
+              "options": [
+                "check out",
+                "check in",
+                "reservation",
+                "credit card"
+              ],
+              "answer": "check out",
+              "explanation": "“check out” means complete the process of leaving a hotel.",
+              "bookPage": 30
+            },
+            {
+              "prompt": "You arrive with a suitcase and give your name to receive your room key. What do you do?",
+              "options": [
+                "credit card",
+                "check out",
+                "check in",
+                "reservation"
+              ],
+              "answer": "check in",
+              "explanation": "Checking in is the arrival step when the hotel registers you.",
+              "bookPage": 31
+            }
+          ]
+        },
+        {
+          "id": "u3-l3",
+          "title": "Request housekeeping services",
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “more pieces of cloth used to dry yourself”?",
+              "options": [
+                "skirt hangers",
+                "rollaway bed",
+                "extra towels",
+                "hair dryer"
+              ],
+              "answer": "extra towels",
+              "explanation": "“extra towels” means more pieces of cloth used to dry yourself.",
+              "bookPage": 32
+            },
+            {
+              "prompt": "Which word or phrase means “a device that blows air to dry your hair”?",
+              "options": [
+                "extra towels",
+                "hair dryer",
+                "skirt hangers",
+                "rollaway bed"
+              ],
+              "answer": "hair dryer",
+              "explanation": "“hair dryer” means a device that blows air to dry your hair.",
+              "bookPage": 32
+            },
+            {
+              "prompt": "Which word or phrase means “items used to hang skirts in a closet”?",
+              "options": [
+                "skirt hangers",
+                "rollaway bed",
+                "extra towels",
+                "hair dryer"
+              ],
+              "answer": "skirt hangers",
+              "explanation": "“skirt hangers” means items used to hang skirts in a closet.",
+              "bookPage": 32
+            },
+            {
+              "prompt": "Which word or phrase means “an extra bed that can be moved into a room”?",
+              "options": [
+                "extra towels",
+                "hair dryer",
+                "skirt hangers",
+                "rollaway bed"
+              ],
+              "answer": "rollaway bed",
+              "explanation": "“rollaway bed” means an extra bed that can be moved into a room.",
+              "bookPage": 32
+            },
+            {
+              "prompt": "Your hair is wet and you want to dry it quickly before dinner. What do you request?",
+              "options": [
+                "rollaway bed",
+                "hair dryer",
+                "extra towels",
+                "skirt hangers"
+              ],
+              "answer": "hair dryer",
+              "explanation": "A hair dryer blows air through wet hair.",
+              "bookPage": 32
+            }
+          ]
+        },
+        {
+          "id": "u3-l4",
+          "title": "Choose a hotel",
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “wireless internet access”?",
+              "options": [
+                "comfortable",
+                "Wi-Fi",
+                "Theater District",
+                "hotel services"
+              ],
+              "answer": "Wi-Fi",
+              "explanation": "“Wi-Fi” means wireless internet access.",
+              "bookPage": 35
+            },
+            {
+              "prompt": "Which word or phrase means “an area of a city known for its theaters”?",
+              "options": [
+                "Theater District",
+                "hotel services",
+                "comfortable",
+                "Wi-Fi"
+              ],
+              "answer": "Theater District",
+              "explanation": "“Theater District” means an area of a city known for its theaters.",
+              "bookPage": 35
+            },
+            {
+              "prompt": "Which word or phrase means “things a hotel does for its guests”?",
+              "options": [
+                "comfortable",
+                "Wi-Fi",
+                "Theater District",
+                "hotel services"
+              ],
+              "answer": "hotel services",
+              "explanation": "“hotel services” means things a hotel does for its guests.",
+              "bookPage": 35
+            },
+            {
+              "prompt": "Which word or phrase means “pleasant to rest or sleep in”?",
+              "options": [
+                "Theater District",
+                "hotel services",
+                "comfortable",
+                "Wi-Fi"
+              ],
+              "answer": "comfortable",
+              "explanation": "“comfortable” means pleasant to rest or sleep in.",
+              "bookPage": 35
+            },
+            {
+              "prompt": "You need to join an online class from your room. Which feature matters most?",
+              "options": [
+                "Wi-Fi",
+                "Theater District",
+                "hotel services",
+                "comfortable"
+              ],
+              "answer": "Wi-Fi",
+              "explanation": "Wi-Fi lets your device connect to the internet.",
+              "bookPage": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Cars and Driving",
+      "lessons": [
+        {
+          "id": "u4-l1",
+          "title": "Discuss a car accident",
+          "grammar": [
+            {
+              "prompt": "I ___ driving home when it started raining.",
+              "options": [
+                "am",
+                "have",
+                "was",
+                "were"
+              ],
+              "answer": "was",
+              "explanation": "Driving was already in progress. The subject I takes was.",
+              "bookPage": 40
+            },
+            {
+              "prompt": "The passengers ___ sleeping when the bus stopped.",
+              "options": [
+                "has",
+                "were",
+                "was",
+                "is"
+              ],
+              "answer": "were",
+              "explanation": "Passengers is plural, so use were with sleeping.",
+              "bookPage": 40
+            },
+            {
+              "prompt": "What were you ___ when the light changed?",
+              "options": [
+                "doing",
+                "did",
+                "do",
+                "done"
+              ],
+              "answer": "doing",
+              "explanation": "Were needs the -ing form for an action in progress.",
+              "bookPage": 40
+            },
+            {
+              "prompt": "I was parking when a bicycle ___ past.",
+              "options": [
+                "goes",
+                "going",
+                "has went",
+                "went"
+              ],
+              "answer": "went",
+              "explanation": "Went describes the completed event during the longer action.",
+              "bookPage": 40
+            }
+          ],
+          "vocabulary": [
+            {
+              "prompt": "what is the name of (5) ?",
+              "image": "/books/level5/chapter4/l1/images/u4-l1(car-outside).png",
+              "options": [
+                "windshield",
+                "windshield wiper",
+                "steering wheel",
+                "seat belt"
+              ],
+              "answer": "windshield",
+              "explanation": "“look at page 40",
+              "bookPage": 40
+            },
+            {
+              "prompt": "what is the name of (4) ?",
+              "image": "/books/level5/chapter4/l1/images/u4-l1(car-outside).png",
+              "options": [
+                "steering wheel",
+                "seat belt",
+                "bumper",
+                "windshield wiper"
+              ],
+              "answer": "windshield wiper",
+                "explanation": "“windshield wiper” means a part that clears rain from the front window.",
+              "bookPage": 40
+            },
+            {
+              "prompt": "what is the name of (1) ?",
+              "image": "/books/level5/chapter4/l1/images/u4-l1(car-inside).png",
+              "options": [
+                "bumper",
+                "headlight",
+                "steering wheel",
+                "seat belt"
+              ],
+              "answer": "steering wheel",
+              "explanation": "“look at page 40",
+              "bookPage": 40
+            },
+            {
+              "prompt": "what is the name of (10) ?",
+              "image": "/books/level5/chapter4/l1/images/u4-l1(car-inside).png",
+              "options": [
+                "windshield",
+                "seat belt",
+                "bumper",
+                "headlight"
+              ],
+              "answer": "seat belt",
+              "explanation": "“look at page 40",
+              "bookPage": 40
+            },
+            {
+              "prompt": "What is the name of (10) ?",
+              "image": "/books/level5/chapter4/l1/images/u4-l1(car-outside).png",
+              "options": [
+                "bumper",
+                "headlight",
+                "windshield",
+                "windshield wiper"
+              ],
+              "answer": "bumper",
+              "explanation": "“look at page 40",
+              "bookPage": 40
+            },
+            {
+              "prompt": "What is the name of (1) ?",
+              "image": "/books/level5/chapter4/l1/images/u4-l1(car-outside).png",
+              "options": [
+                "windshield",
+                "windshield wiper",
+                "steering wheel",
+                "headlight"
+              ],
+              "answer": "headlight",
+              "explanation": "“look at page 40",
+              "bookPage": 40
+            }
+          ]
+        },
+        {
+          "id": "u4-l2",
+          "title": "Describe a car problem",
+          "grammar": [
+            {
+              "prompt": "The heater is too hot. Please ___.",
+              "options": [
+                "turn off it",
+                "it turn off",
+                "off turn it",
+                "turn it off"
+              ],
+              "answer": "turn it off",
+              "explanation": "The pronoun it goes between turn and off.",
+              "bookPage": 42
+            },
+            {
+              "prompt": "Our friends are waiting. Let's ___ at the station.",
+              "options": [
+                "them pick up",
+                "up pick them",
+                "pick them up",
+                "pick up them"
+              ],
+              "answer": "pick them up",
+              "explanation": "Them goes between pick and up.",
+              "bookPage": 42
+            },
+            {
+              "prompt": "The rental car is due today. We must ___ before noon.",
+              "options": [
+                "off drop it",
+                "drop it off",
+                "drop off it",
+                "it drop off"
+              ],
+              "answer": "drop it off",
+              "explanation": "With a pronoun, drop off becomes drop it off.",
+              "bookPage": 42
+            }
+          ],
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “make equipment start working”?",
+              "options": [
+                "turn off",
+                "pick up",
+                "drop off",
+                "turn on"
+              ],
+              "answer": "turn on",
+              "explanation": "“turn on” means make equipment start working.",
+              "bookPage": 42
+            },
+            {
+              "prompt": "Which word or phrase means “make equipment stop working”?",
+              "options": [
+                "drop off",
+                "fill up",
+                "turn off",
+                "pick up"
+              ],
+              "answer": "turn off",
+              "explanation": "“turn off” means make equipment stop working.",
+              "bookPage": 42
+            },
+            {
+              "prompt": "Which word or phrase means “collect someone or something”?",
+              "options": [
+                "turn on",
+                "pick up",
+                "drop off",
+                "fill up"
+              ],
+              "answer": "pick up",
+              "explanation": "“pick up” means collect someone or something.",
+              "bookPage": 42
+            },
+            {
+              "prompt": "Which word or phrase means “leave someone or something at a destination”?",
+              "options": [
+                "drop off",
+                "fill up",
+                "turn on",
+                "turn off"
+              ],
+              "answer": "drop off",
+              "explanation": "“drop off” means leave someone or something at a destination.",
+              "bookPage": 42
+            },
+            {
+              "prompt": "Which word or phrase means “put fuel in a tank until it is full”?",
+              "options": [
+                "turn on",
+                "turn off",
+                "pick up",
+                "fill up"
+              ],
+              "answer": "fill up",
+              "explanation": "“fill up” means put fuel in a tank until it is full.",
+              "bookPage": 42
+            },
+            {
+              "prompt": "You stop at the airport to collect a friend. Which verb describes your plan?",
+              "options": [
+                "turn off",
+                "drop off",
+                "pick up",
+                "turn on"
+              ],
+              "answer": "pick up",
+              "explanation": "You pick someone up when you collect them for a ride.",
+              "bookPage": 42
+            }
+          ]
+        },
+        {
+          "id": "u4-l3",
+          "title": "Rent a car",
+          "vocabulary": [
+            {
+              "prompt": "What is this car type?",
+              "image": "/books/level5/chapter4/l3/images/full_size_sedan.jpg",
+              "options": [
+                "full-size sedan",
+                "SUV",
+                "convertible",
+                "compact car"
+              ],
+              "answer": "full-size sedan",
+              "explanation": "“look at page 44",
+              "bookPage": 44
+            },
+            {
+              "prompt": "What is this car type?",
+              "image": "/books/level5/chapter4/l3/images/luxury_car.jpg",
+              "options": [
+                "sports car",
+                "compact car",
+                "minivan / van",
+                "luxury car"
+              ],
+              "answer": "luxury car",
+              "explanation": "“look at page 44",
+              "bookPage": 44
+            },
+            {
+              "prompt": "What is this car type?",
+               "image": "/books/level5/chapter4/l3/images/sport_car.jpeg",
+              "options": [
+                "minivan / van",
+                "SUV",
+                "sports car",
+                "station wagon"
+              ],
+              "answer": "sports car",
+              "explanation": "“look at page 44",
+              "bookPage": 44
+            },
+            {
+              "prompt": "What is this car type?",
+              "image": "/books/level5/chapter4/l3/images/suv_car.jpg",
+              "options": [
+                "sports car",
+                "station wagon",
+                "convertible",
+                "SUV"
+              ],
+              "answer": "SUV",
+              "explanation": "“look at page 44",
+              "bookPage": 44
+            },
+            {
+              "prompt": "What is this car type?",
+              "image": "/books/level5/chapter4/l3/images/van_car.jpg",
+              "options": [
+                "convertible",
+                "compact car",
+                "minivan / van",
+                "station wagon"
+              ],
+              "answer": "minivan / van",
+              "explanation": "“look at page 44”",
+              "bookPage": 44
+            }
+          ]
+        },
+        {
+          "id": "u4-l4",
+          "title": "Discuss good and bad driving",
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “drive too close to the vehicle ahead”?",
+              "options": [
+                "weave through traffic",
+                "tailgate",
+                "honk",
+                "observe the speed limit"
+              ],
+              "answer": "tailgate",
+              "explanation": "“tailgate” means drive too close to the vehicle ahead.",
+              "bookPage": 46
+            },
+            {
+              "prompt": "Which word or phrase means “sound the horn”?",
+              "options": [
+                "honk",
+                "observe the speed limit",
+                "weave through traffic",
+                "tailgate"
+              ],
+              "answer": "honk",
+              "explanation": "“honk” means sound the horn.",
+              "bookPage": 46
+            },
+            {
+              "prompt": "Which word or phrase means “stay within the maximum permitted speed”?",
+              "options": [
+                "weave through traffic",
+                "tailgate",
+                "honk",
+                "observe the speed limit"
+              ],
+              "answer": "observe the speed limit",
+              "explanation": "“observe the speed limit” means stay within the maximum permitted speed.",
+              "bookPage": 46
+            },
+            {
+              "prompt": "Which word or phrase means “move repeatedly between lanes to pass vehicles”?",
+              "options": [
+                "honk",
+                "observe the speed limit",
+                "weave through traffic",
+                "tailgate"
+              ],
+              "answer": "weave through traffic",
+              "explanation": "“weave through traffic” means move repeatedly between lanes to pass vehicles.",
+              "bookPage": 46
+            },
+            {
+              "prompt": "The driver behind you leaves almost no space between the cars. What does that driver do?",
+              "options": [
+                "tailgate",
+                "honk",
+                "observe the speed limit",
+                "weave through traffic"
+              ],
+              "answer": "tailgate",
+              "explanation": "Drivers tailgate when they follow another vehicle too closely.",
+              "bookPage": 46
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Personal Care and Appearance",
+      "lessons": [
+        {
+          "id": "u5-l1",
+          "title": "Ask for something in a store",
+          "grammar": [
+            {
+              "prompt": "How ___ bottles of shampoo do we need?",
+              "options": [
+                "a little",
+                "any",
+                "many",
+                "much"
+              ],
+              "answer": "many",
+              "explanation": "Bottles can be counted individually.",
+              "bookPage": 53
+            },
+            {
+              "prompt": "How ___ toothpaste is left?",
+              "options": [
+                "several",
+                "much",
+                "many",
+                "a few"
+              ],
+              "answer": "much",
+              "explanation": "Toothpaste is a substance measured by amount.",
+              "bookPage": 53
+            },
+            {
+              "prompt": "The store sells a lot ___ brushes.",
+              "options": [
+                "of",
+                "at",
+                "to",
+                "for"
+              ],
+              "answer": "of",
+              "explanation": "The complete expression is a lot of.",
+              "bookPage": 53
+            },
+            {
+              "prompt": "We don't have ___ razors left at all.",
+              "options": [
+                "much",
+                "a little",
+                "one",
+                "any"
+              ],
+              "answer": "any",
+              "explanation": "Any fits a negative sentence with the plural noun razors.",
+              "bookPage": 53
+            }
+          ],
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “a tool with a row of teeth for arranging hair”?",
+              "options": [
+                "comb",
+                "razor",
+                "toothpaste",
+                "sunscreen"
+              ],
+              "answer": "comb",
+              "explanation": "“comb” means a tool with a row of teeth for arranging hair.",
+              "bookPage": 52
+            },
+            {
+              "prompt": "Which word or phrase means “a tool used to shave”?",
+              "options": [
+                "toothpaste",
+                "sunscreen",
+                "shampoo",
+                "razor"
+              ],
+              "answer": "razor",
+              "explanation": "“razor” means a tool used to shave.",
+              "bookPage": 52
+            },
+            {
+              "prompt": "Which word or phrase means “a substance used with a brush to clean teeth”?",
+              "options": [
+                "shampoo",
+                "dental floss",
+                "toothpaste",
+                "sunscreen"
+              ],
+              "answer": "toothpaste",
+              "explanation": "“toothpaste” means a substance used with a brush to clean teeth.",
+              "bookPage": 52
+            },
+            {
+              "prompt": "Which word or phrase means “a product that protects skin from the sun”?",
+              "options": [
+                "comb",
+                "sunscreen",
+                "shampoo",
+                "dental floss"
+              ],
+              "answer": "sunscreen",
+              "explanation": "“sunscreen” means a product that protects skin from the sun.",
+              "bookPage": 52
+            },
+            {
+              "prompt": "Which word or phrase means “a product used to wash hair”?",
+              "options": [
+                "shampoo",
+                "dental floss",
+                "comb",
+                "razor"
+              ],
+              "answer": "shampoo",
+              "explanation": "“shampoo” means a product used to wash hair.",
+              "bookPage": 52
+            },
+            {
+              "prompt": "Which word or phrase means “a thin thread used to clean between teeth”?",
+              "options": [
+                "comb",
+                "razor",
+                "toothpaste",
+                "dental floss"
+              ],
+              "answer": "dental floss",
+              "explanation": "“dental floss” means a thin thread used to clean between teeth.",
+              "bookPage": 52
+            },
+            {
+              "prompt": "You want to clean the narrow spaces between your teeth. Which product do you buy?",
+              "options": [
+                "comb",
+                "razor",
+                "toothpaste",
+                "dental floss"
+              ],
+              "answer": "dental floss",
+              "explanation": "Dental floss is thin enough to reach between teeth.",
+              "bookPage": 52
+            }
+          ]
+        },
+        {
+          "id": "u5-l2",
+          "title": "Make an appointment at a salon or spa",
+          "grammar": [
+            {
+              "prompt": "I didn't see ___ at the front desk.",
+              "options": [
+                "anyone",
+                "no one",
+                "nobody",
+                "not anyone"
+              ],
+              "answer": "anyone",
+              "explanation": "Didn't already makes the sentence negative, so use anyone.",
+              "bookPage": 54
+            },
+            {
+              "prompt": "The salon was empty. ___ was waiting.",
+              "options": [
+                "Everyone",
+                "Someone",
+                "Both clients",
+                "No one"
+              ],
+              "answer": "No one",
+              "explanation": "An empty salon has zero people waiting.",
+              "bookPage": 54
+            },
+            {
+              "prompt": "Someone ___ available at three.",
+              "options": [
+                "were",
+                "have",
+                "is",
+                "are"
+              ],
+              "answer": "is",
+              "explanation": "Someone takes a singular verb.",
+              "bookPage": 54
+            }
+          ],
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “an agreed time for a service”?",
+              "options": [
+                "opening",
+                "available",
+                "haircut",
+                "appointment"
+              ],
+              "answer": "appointment",
+              "explanation": "“appointment” means an agreed time for a service.",
+              "bookPage": 54
+            },
+            {
+              "prompt": "Which word or phrase means “a free time in a schedule”?",
+              "options": [
+                "haircut",
+                "appointment",
+                "opening",
+                "available"
+              ],
+              "answer": "opening",
+              "explanation": "“opening” means a free time in a schedule.",
+              "bookPage": 54
+            },
+            {
+              "prompt": "Which word or phrase means “free to see a customer”?",
+              "options": [
+                "opening",
+                "available",
+                "haircut",
+                "appointment"
+              ],
+              "answer": "available",
+              "explanation": "“available” means free to see a customer.",
+              "bookPage": 54
+            },
+            {
+              "prompt": "Which word or phrase means “a service that shortens or shapes hair”?",
+              "options": [
+                "haircut",
+                "appointment",
+                "opening",
+                "available"
+              ],
+              "answer": "haircut",
+              "explanation": "“haircut” means a service that shortens or shapes hair.",
+              "bookPage": 54
+            },
+            {
+              "prompt": "The stylist has a free slot at four. What is that slot called?",
+              "options": [
+                "available",
+                "haircut",
+                "opening",
+                "appointment"
+              ],
+              "answer": "opening",
+              "explanation": "An opening is an unbooked time that a customer can reserve.",
+              "bookPage": 54
+            }
+          ]
+        },
+        {
+          "id": "u5-l3",
+          "title": "Discuss ways to improve appearance",
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “an operation intended to change appearance”?",
+              "options": [
+                "bald",
+                "advice",
+                "cosmetic surgery",
+                "hair loss"
+              ],
+              "answer": "cosmetic surgery",
+              "explanation": "“cosmetic surgery” means an operation intended to change appearance.",
+              "bookPage": 56
+            },
+            {
+              "prompt": "Which word or phrase means “the process of losing hair”?",
+              "options": [
+                "cosmetic surgery",
+                "hair loss",
+                "bald",
+                "advice"
+              ],
+              "answer": "hair loss",
+              "explanation": "“hair loss” means the process of losing hair.",
+              "bookPage": 56
+            },
+            {
+              "prompt": "Which word or phrase means “having little or no hair on the head”?",
+              "options": [
+                "bald",
+                "advice",
+                "cosmetic surgery",
+                "hair loss"
+              ],
+              "answer": "bald",
+              "explanation": "“bald” means having little or no hair on the head.",
+              "bookPage": 56
+            },
+            {
+              "prompt": "Which word or phrase means “suggestions about what to do”?",
+              "options": [
+                "cosmetic surgery",
+                "hair loss",
+                "bald",
+                "advice"
+              ],
+              "answer": "advice",
+              "explanation": "“advice” means suggestions about what to do.",
+              "bookPage": 56
+            },
+            {
+              "prompt": "A reader asks what she should do. What is she asking the writer to give her?",
+              "options": [
+                "bald",
+                "advice",
+                "cosmetic surgery",
+                "hair loss"
+              ],
+              "answer": "advice",
+              "explanation": "She wants a suggestion about her next step, which is advice.",
+              "bookPage": 56
+            }
+          ]
+        },
+        {
+          "id": "u5-l4",
+          "title": "Define the meaning of beauty",
+          "vocabulary": [
+            {
+              "prompt": "Which word or phrase means “visible characteristics such as eye shape or hair”?",
+              "options": [
+                "youth",
+                "physical features",
+                "attractive",
+                "unattractive"
+              ],
+              "answer": "physical features",
+              "explanation": "“physical features” means visible characteristics such as eye shape or hair.",
+              "bookPage": 58
+            },
+            {
+              "prompt": "Which word or phrase means “pleasant to look at”?",
+              "options": [
+                "attractive",
+                "unattractive",
+                "youth",
+                "health"
+              ],
+              "answer": "attractive",
+              "explanation": "“attractive” means pleasant to look at.",
+              "bookPage": 58
+            },
+            {
+              "prompt": "Which word or phrase means “not pleasing in appearance”?",
+              "options": [
+                "youth",
+                "health",
+                "physical features",
+                "unattractive"
+              ],
+              "answer": "unattractive",
+              "explanation": "“unattractive” means not pleasing in appearance.",
+              "bookPage": 58
+            },
+            {
+              "prompt": "Which word or phrase means “the state of being young”?",
+              "options": [
+                "physical features",
+                "attractive",
+                "youth",
+                "health"
+              ],
+              "answer": "youth",
+              "explanation": "“youth” means the state of being young.",
+              "bookPage": 58
+            },
+            {
+              "prompt": "Which word or phrase means “the general condition of the body”?",
+              "options": [
+                "unattractive",
+                "health",
+                "physical features",
+                "attractive"
+              ],
+              "answer": "health",
+              "explanation": "“health” means the general condition of the body.",
+              "bookPage": 58
+            },
+            {
+              "prompt": "A speaker describes eye shape, height, and hair. What is she describing?",
+              "options": [
+                "physical features",
+                "attractive",
+                "unattractive",
+                "youth"
+              ],
+              "answer": "physical features",
+              "explanation": "These visible characteristics are physical features.",
+              "bookPage": 58
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
